@@ -1,0 +1,177 @@
+[
+  {
+    "id": "1",
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "dystopian",
+    "description": "A chilling vision of totalitarian government surveillance, propaganda, and the destruction of individual thought. Perfect for analytical readers who enjoy political philosophy and dark introspection."
+  },
+  {
+    "id": "2",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "genre": "psychology",
+    "description": "Explores two systems of thought — fast intuition and slow analytical reasoning. Essential for curious, analytical minds interested in psychology and human decision-making."
+  },
+  {
+    "id": "3",
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "genre": "philosophy",
+    "description": "Personal writings of a Roman emperor on stoic philosophy, self-discipline, and finding meaning. Ideal for introspective readers drawn to philosophy and ancient wisdom."
+  },
+  {
+    "id": "4",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "history",
+    "description": "A sweeping history of humankind from prehistoric times to the modern day. Challenges assumptions, blends science and history, appeals to curious generalists."
+  },
+  {
+    "id": "5",
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "genre": "fantasy",
+    "description": "Epic fantasy following a legendary hero narrating his own story. Rich world-building, deep magic systems, and emotional character development for imaginative readers."
+  },
+  {
+    "id": "6",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "romance",
+    "description": "A witty exploration of love, class, and marriage in Regency England. Perfect for readers who enjoy sharp social commentary and clever character dynamics."
+  },
+  {
+    "id": "7",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "fiction",
+    "description": "A powerful story of racial injustice and moral growth seen through a child's eyes in the American South. Ideal for thoughtful readers interested in ethics and empathy."
+  },
+  {
+    "id": "8",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "fiction",
+    "description": "A tragic tale of wealth, love, and the American Dream in the Jazz Age. Suited for reflective readers who appreciate elegant prose and social critique."
+  },
+  {
+    "id": "9",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "sci-fi",
+    "description": "Epic science fiction on a desert planet involving politics, religion, and ecology. Great for strategic thinkers and fans of complex world-building."
+  },
+  {
+    "id": "10",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "fantasy",
+    "description": "A charming adventure of Bilbo Baggins, dragons, and unexpected courage. Perfect for imaginative readers who love quests and friendship."
+  },
+  {
+    "id": "11",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "self-help",
+    "description": "Practical strategies for building good habits and breaking bad ones through small changes. Ideal for disciplined readers seeking personal growth."
+  },
+  {
+    "id": "12",
+    "title": "Educated",
+    "author": "Tara Westover",
+    "genre": "memoir",
+    "description": "A memoir of a woman who escapes a survivalist family to pursue education. Inspiring for readers who value resilience and self-discovery."
+  },
+  {
+    "id": "13",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "fiction",
+    "description": "A philosophical fable about following one's dreams and listening to the universe. Suited for spiritual and introspective readers."
+  },
+  {
+    "id": "14",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "genre": "fantasy",
+    "description": "A young boy discovers he is a wizard and attends a magical school. Perfect for readers who love wonder, friendship, and coming-of-age stories."
+  },
+  {
+    "id": "15",
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "genre": "thriller",
+    "description": "A woman shoots her husband and never speaks again. A gripping psychological thriller for readers who enjoy mystery and twists."
+  },
+  {
+    "id": "16",
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "genre": "philosophy",
+    "description": "A spiritual journey of self-discovery along the path to enlightenment. Ideal for contemplative readers exploring meaning and inner peace."
+  },
+  {
+    "id": "17",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "genre": "finance",
+    "description": "Timeless lessons on wealth, greed, and happiness through behavioral finance. Great for practical thinkers interested in money mindset."
+  },
+  {
+    "id": "18",
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "genre": "sci-fi",
+    "description": "A lone scientist must save Earth from catastrophe using science and ingenuity. Perfect for problem-solvers and hard sci-fi fans."
+  },
+  {
+    "id": "19",
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "genre": "fiction",
+    "description": "A woman explores alternate lives in a library between life and death. Thought-provoking for readers reflecting on regret and choices."
+  },
+  {
+    "id": "20",
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "genre": "fantasy",
+    "description": "A reimagining of the witch Circe from Greek mythology. Empowers readers who enjoy feminist retellings and mythological depth."
+  },
+  {
+    "id": "21",
+    "title": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "genre": "psychology",
+    "description": "A psychiatrist's experiences in Nazi concentration camps and the power of finding meaning. Profound for resilient, philosophical readers."
+  },
+  {
+    "id": "22",
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "genre": "fiction",
+    "description": "A rebellious teenager's cynical journey through New York. Resonates with introspective and alienated young minds."
+  },
+  {
+    "id": "23",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "genre": "romance",
+    "description": "A governess's passionate and moral journey toward independence and love. Classic for strong-willed, emotional readers."
+  },
+  {
+    "id": "24",
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "genre": "fantasy",
+    "description": "An epic quest to destroy a powerful ring and defeat darkness. Ideal for lovers of grand adventures and deep lore."
+  },
+  {
+    "id": "25",
+    "title": "Thinking in Bets",
+    "author": "Annie Duke",
+    "genre": "psychology",
+    "description": "How to make smarter decisions by embracing uncertainty like a professional poker player."
+  }
+]
